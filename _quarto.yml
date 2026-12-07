@@ -10,13 +10,15 @@ website:
       - text: Home
         href: index.qmd
       - text: About
-        href: index.qmd#about
+        href: about.qmd
       - text: Skills
-        href: index.qmd#skills
+        href: skills.qmd
       - text: Publications
-        href: index.qmd#publications
+        href: publications.qmd
       - text: Awards
-        href: index.qmd#awards
+        href: awards.qmd
+      - text: Contact
+        href: mailto:a.pandey@colostate.edu
 
 format:
   html:

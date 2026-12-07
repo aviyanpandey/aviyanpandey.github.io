@@ -1,0 +1,24 @@
+---
+title: "Skills"
+toc: false
+---
+
+:::::: skills-grid
+::: skill-card
+### Soil Biogeochemistry & Isotope Techniques
+
+Stable isotope tracing (¹³C and ¹⁵N), soil CO₂ efflux measurements, microbial biomass C and N, extracellular enzyme assays, soil organic matter fractionation
+:::
+
+::: skill-card
+### Experimental Ecology
+
+Field-based global change experiments, controlled-environment experimentation, multifactorial experimental design, water and nutrient manipulation, plant and root phenotyping
+:::
+
+::: skill-card
+### Statistical Analysis & Data Science
+
+R programming, linear and generalized linear mixed-effects models, multivariate analysis, machine learning, scientific data visualization, reproducible workflows
+:::
+::::::
