@@ -3,7 +3,8 @@ title: "About"
 toc: false
 ---
 
-## Research Interests
+::: panel-tabset
+### Research Interests
 
 My research focuses on understanding how interactions among plants, soils, microorganisms, and environmental factors regulate ecosystem processes. I am particularly interested in the following research areas:
 
@@ -15,7 +16,7 @@ My research focuses on understanding how interactions among plants, soils, micro
 - Plant Resource Acquisition under Environmental Stress
 - Sustainable and Climate-Resilient Agroecosystems
 
-## Education
+### Education
 
 **Colorado State University** \| Fort Collins, CO\
 PhD in Soil and Crop Sciences \| May 2026 – Present\
@@ -29,7 +30,7 @@ MS in Environmental Sciences \| Jan 2024 – Dec 2025\
 BS in Agricultural Sciences \| June 2018 – Dec 2022\
 *Thesis: Effect of Nitrogen and Zinc on Performance of Mungbean (Vigna radiata) during Summer Planting in Sundarbazar Lamjung*
 
-## Experience
+### Experience
 
 **Graduate Research Assistant** \| Colorado State University \| May 2026 – Present\
 Root functional plasticity, Rhizosphere carbon dynamics, Nitrogen acquisition, Stable isotope labeling
