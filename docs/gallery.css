@@ -1,0 +1,82 @@
+.gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.gf-btn {
+  border: 1px solid rgba(128, 128, 128, 0.5);
+  background: transparent;
+  color: inherit;
+  padding: 0.4rem 1.1rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.gf-btn:hover {
+  background: rgba(128, 128, 128, 0.15);
+}
+
+.gf-btn.active {
+  background: #2e7d5b;
+  border-color: #2e7d5b;
+  color: #fff;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.g-card {
+  margin: 0;
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.g-img {
+  aspect-ratio: 4 / 3;
+  /* shows when a photo is missing */
+  background: linear-gradient(135deg, rgba(46, 125, 91, 0.35), rgba(128, 128, 128, 0.25));
+}
+
+.g-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.g-card figcaption {
+  padding: 0.8rem 1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.g-card figcaption span {
+  font-size: 0.88rem;
+  opacity: 0.75;
+}
+
+/* section jump links */
+a.gf-btn {
+  text-decoration: none;
+  display: inline-block;
+}
+
+/* space between gallery sections */
+h2 {
+  scroll-margin-top: 70px;
+  margin-top: 2.5rem;
+}
+
+.gallery-grid {
+  margin-bottom: 1rem;
+}

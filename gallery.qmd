@@ -1,0 +1,135 @@
+---
+title: "Research in Action"
+subtitle: "Highlights from my research and academic journey."
+toc: false
+css: gallery.css
+---
+
+```{=html}
+<nav class="gallery-filters" aria-label="Jump to section">
+  <a class="gf-btn" href="#agu">AGU</a>
+  <a class="gf-btn" href="#canvas">CANVAS</a>
+  <a class="gf-btn" href="#gsc">GSC</a>
+  <a class="gf-btn" href="#3mt">3MT</a>
+</nav>
+```
+
+## AGU Annual Meeting {#agu}
+
+Presenting my warming × nitrogen work at the American Geophysical Union Annual Meeting.
+
+```{=html}
+<div class="gallery-grid">
+
+  <figure class="g-card">
+    <div class="g-img"><img src="images/gallery/agu-1.jpg" alt="AGU photo 1" loading="lazy" onerror="this.style.display='none'"></div>
+    <figcaption>
+      <strong>Poster presentation, AGU 2024</strong>
+    </figcaption>
+  </figure>
+
+  <figure class="g-card">
+    <div class="g-img"><img src="images/gallery/agu-2.jpg" alt="AGU photo 2" loading="lazy" onerror="this.style.display='none'"></div>
+    <figcaption>
+      <strong>Attending AGU 2024</strong>
+    </figcaption>
+  </figure>
+
+</div>
+```
+
+## CANVAS Annual Meeting {#canvas}
+
+Recieving 2025 Brdige Scholar Award at CANVAS 2025.
+
+```{=html}
+<div class="gallery-grid">
+
+  <figure class="g-card">
+    <div class="g-img"><img src="images/gallery/canvas-1.jpg" alt="CANVAS photo 1" loading="lazy" onerror="this.style.display='none'"></div>
+    <figcaption>
+      <strong>Receiving 2025 Bridge Scholar Award</strong>
+    </figcaption>
+  </figure>
+
+  <figure class="g-card">
+    <div class="g-img"><img src="images/gallery/canvas-2.jpg" alt="CANVAS photo 2" loading="lazy" onerror="this.style.display='none'"></div>
+    <figcaption>
+      <strong>2025 Bridge Scholar Award</strong>
+    </figcaption>
+  </figure>
+
+</div>
+```
+
+## Global Sustainability Challenge {#gsc}
+
+Regional finalist, Global Sustainability Challenge 2025–26, Stanford Doerr School of Sustainability.
+
+```{=html}
+<div class="gallery-grid">
+
+  <figure class="g-card">
+    <div class="g-img"><img src="images/gallery/gsc-1.jpg" alt="Global Sustainability Challenge photo 1" loading="lazy" onerror="this.style.display='none'"></div>
+    <figcaption>
+      <strong>Certificate of Achievement at GSC Challenge 2025-26</strong>
+    </figcaption>
+  </figure>
+
+</div>
+```
+
+## Three Minute Thesis (3MT) {#3mt}
+
+Communicating my thesis research in three minutes at Tennessee State University, including a third-place finish in 2025.
+
+```{=html}
+<div class="gallery-grid">
+
+  <figure class="g-card">
+    <div class="g-img"><img src="images/gallery/3mt-1.jpg" alt="3MT photo 1" loading="lazy" onerror="this.style.display='none'"></div>
+    <figcaption>
+      <strong>Presenting 3MT at TSU, 2025</strong>
+    </figcaption>
+  </figure>
+
+  <figure class="g-card">
+    <div class="g-img"><img src="images/gallery/3mt-2.jpg" alt="3MT photo 2" loading="lazy" onerror="this.style.display='none'"></div>
+    <figcaption>
+      <strong>Third Place at 3MT Competition, 2025</strong>
+    </figcaption>
+  </figure>
+  
+    <figure class="g-card">
+    <div class="g-img"><img src="images/gallery/3mt-3.jpg" alt="3MT photo 2" loading="lazy" onerror="this.style.display='none'"></div>
+    <figcaption>
+      <strong>Finalists from 3MT Competition at TSU, 2025</strong>
+    </figcaption>
+  </figure>
+
+</div>
+```
+
+## B4U Mentorship Program {#B4u}
+
+Attending culminating event at Bayer head office under Bayer Mentorship Program.
+
+```{=html}
+<div class="gallery-grid">
+
+  <figure class="g-card">
+    <div class="g-img"><img src="images/gallery/canvas-1.jpg" alt="CANVAS photo 1" loading="lazy" onerror="this.style.display='none'"></div>
+    <figcaption>
+      <strong>Receiving 2025 Bridge Scholar Award</strong>
+    </figcaption>
+  </figure>
+
+  <figure class="g-card">
+    <div class="g-img"><img src="images/gallery/canvas-2.jpg" alt="CANVAS photo 2" loading="lazy" onerror="this.style.display='none'"></div>
+    <figcaption>
+      <strong>2025 Bridge Scholar Award</strong>
+    </figcaption>
+  </figure>
+
+</div>
+```
