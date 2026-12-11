@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: docs
+  resources: google76901c2a36feab96.html
 
 website:
   title: "Aviyan Pandey"
