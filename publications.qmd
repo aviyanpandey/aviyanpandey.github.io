@@ -8,8 +8,6 @@ toc: false
 
 **2026**
 
-Pandey, A., Gamage, L., Manu, M., Gaire, M., & Li, J. (2026). Temporal Shift in Microbial Controls of Soil Respiration Under Warming and Nitrogen Fertilization. GCB Bioenergy, 19(2), e70204. [View DOI ↗](https://doi.org/10.1111/gcbb.70204){target="_blank"}
-
 Pandey, A., Gamage, L., Manu, M., Wang, X., Alford, J., Zhou, S., de Koff, J., Hui, D., & Li, J. (2026). Interactive effects of warming and nitrogen fertilization on soil organic carbon, total nitrogen, soil respiration, and microbial activities. GCB Bioenergy, 18(3), e70081. [View DOI ↗](https://doi.org/10.1111/gcbb.70081){target="_blank"}
 
 **2025**
